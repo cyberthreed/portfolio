@@ -79,6 +79,7 @@ dm: instagram · @cyberthreed | https://www.instagram.com/cyberthreed/
 # the big spot under the hero: a little desktop with a taskbar.
 # app: name | pictures (comma between) | what it is.   more than one picture = they swap like skins. all gifs = a grid
 label: now building
+marquee: now building, Elsewhere OS, the Strays
 title: Elsewhere OS
 tagline: i built a whole little world that makes the internet fun again: a messenger, homepages, a photo studio, a skin maker and a media player, all skinnable, all free.
 app: Messenger | art/ew-messenger-pink.webp, art/ew-messenger-chat.jpg, art/ew-messenger-skins.webp, art/ew-messenger.jpg, art/ew-messenger-virus.webp | the heart of it. my Elsewhere friends, Instagram DMs and Discord servers in one glossy buddy list, with away messages, nudges and whatever skin you're feeling.

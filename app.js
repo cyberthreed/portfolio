@@ -243,7 +243,7 @@ function build({ profile: P, hire: H, feature: F, github: G, pieces: ALL, order:
     const apps = F.apps.filter(a => a.imgs.length), story = ALL.find(p => p.title === F.story);
     const shot = a => a.imgs.every(s => /\.gif$/i.test(s)) ? `<div class="ft-grid">${a.imgs.map(s => `<img src="${esc(s)}" alt="" loading="lazy">`).join('')}</div>`
       : a.imgs.map((s, i) => `<img src="${esc(s)}" alt="${i ? '' : esc(F.title + ' ' + a.name)}" ${i ? 'aria-hidden="true"' : ''} class="${i ? '' : 'on'}" loading="lazy">`).join('');
-    $('feature').innerHTML = `<div class="ticker" aria-hidden="true"><span>${(`★ ${esc(F.label || 'now building')} ★ ${esc(F.title)} `).repeat(8)}</span></div>
+    $('feature').innerHTML = `<div class="ticker" aria-hidden="true"><span>${(F.marquee ? F.marquee.split(',') : [F.label || 'now building', F.title]).map(s => `★ ${esc(s.trim())} `).join('').repeat(8)}</span></div>
       <div class="ft-in"><div class="ft-win"><div class="ft-bar"><i></i><i></i><i></i><span class="ft-name">elsewhere</span></div>
         <div class="ft-shots">${apps.map((a, i) => `<div class="ft-app ${i ? '' : 'on'}" data-app="${i}">${shot(a)}</div>`).join('')}</div>
         <div class="ft-task" role="tablist" aria-label="${esc(F.title)} apps"><span class="ft-orb" aria-hidden="true">✦</span>${apps.map((a, i) => `<button role="tab" aria-selected="${!i}" data-app="${i}">${esc(a.name)}</button>`).join('')}</div></div>
