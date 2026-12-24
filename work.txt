@@ -75,6 +75,8 @@ offer: websites & apps | let's talk | from 1 week
 email: cyberstudios.comms@gmail.com
 touch: tell me what you want made, when you need it and your budget. pics and references help a lot ♡
 dm: instagram · @cyberthreed | https://www.instagram.com/cyberthreed/
+# the universe account: words | link
+universe: @everything.elsewhere | https://www.instagram.com/everything.elsewhere/
 
 
 [feature]
@@ -93,6 +95,8 @@ app: Web Treasures | art/os-wt-01.gif, art/os-wt-02.gif, art/os-wt-03.gif, art/o
 chips: windows, mac, web, no ads, no feed
 link: https://elsewhereos.online
 button: try it free
+# the second button: words | link
+follow: @everything.elsewhere | https://www.instagram.com/everything.elsewhere/
 story: Elsewhere OS
 sticker: i built an OS ↓
 

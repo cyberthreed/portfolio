@@ -226,6 +226,8 @@ function startByte() {
 const seen = new Set();
 function toast(msg) { document.querySelector('.shopnote')?.remove(); const n = document.createElement('div'); n.className = 'shopnote'; n.setAttribute('role', 'status'); n.textContent = msg; document.body.appendChild(n); setTimeout(() => n.remove(), 3000); }
 
+// "words | link" → [words, link], or nothing if the link isn't safe
+const follow = v => { const [w, l] = (v || '').split('|').map(s => s.trim()); return w && safeUrl(l) ? [w, l] : null; };
 function build({ profile: P, hire: H, feature: F, github: G, pieces: ALL, order: ORDER = [] }) {
   const $ = id => document.getElementById(id);
   if (P.name) { $('logo').textContent = P.name; document.title = P.name + ' — portfolio'; }
@@ -250,7 +252,7 @@ function build({ profile: P, hire: H, feature: F, github: G, pieces: ALL, order:
       <div class="ft-txt"><small>${esc(F.label || 'now building')}</small><h2>${esc(F.title)}</h2><p>${esc(F.tagline || '')}</p>
         <div class="ft-now" aria-live="polite"><b></b><span></span></div>
         ${F.chips ? `<ul>${F.chips.split(',').map(c => `<li>${esc(c.trim())}</li>`).join('')}</ul>` : ''}
-        <div class="ft-btns">${safeUrl(F.link) ? `<a class="ft-go" href="${esc(F.link)}" target="_blank" rel="noopener">▶ ${esc(F.button || 'try it')} ↗</a>` : ''}${story ? '<button class="ft-story">read the story</button>' : ''}</div></div></div>`;
+        <div class="ft-btns">${safeUrl(F.link) ? `<a class="ft-go" href="${esc(F.link)}" target="_blank" rel="noopener">▶ ${esc(F.button || 'try it')} ↗</a>` : ''}${story ? '<button class="ft-story">read the story</button>' : ''}${follow(F.follow) ? `<a class="ft-fol" href="${esc(follow(F.follow)[1])}" target="_blank" rel="noopener">${esc(follow(F.follow)[0])}</a>` : ''}</div></div></div>`;
     $('feature').hidden = false;
     const fe = $('feature'); let cur = 0, auto = !reduced, flick = 0;
     const show = n => { cur = (n + apps.length) % apps.length; const a = apps[cur];
@@ -375,6 +377,7 @@ function build({ profile: P, hire: H, feature: F, github: G, pieces: ALL, order:
     const body = `${H.touch ? `<p class="touch-say">${esc(H.touch)}</p>` : ''}
       ${m ? `<div class="touch-mail"><small>email me</small><b>${esc(m).replace('@', '<wbr>@')}</b><div><a class="v-open" href="mailto:${esc(m)}?subject=${encodeURIComponent('commission ✦')}">✉ write to me</a><button class="v-open cp" data-copy>copy it</button></div></div>` : ''}
       ${H.dms.filter(x => safeUrl(x[1])).map(x => `<a class="touch-dm" href="${esc(x[1])}" target="_blank" rel="noopener"><span>or dm me</span><b>${esc(x[0])}</b><i>↗</i></a>`).join('')}
+      ${follow(H.universe) ? `<a class="touch-dm uni" href="${esc(follow(H.universe)[1])}" target="_blank" rel="noopener"><span>see my universe</span><b>${esc(follow(H.universe)[0])}</b><i>↗</i></a>` : ''}
       <button class="touch-back" data-back>← back to the list</button>`;
     openViewer('get in touch', 'commissions', body, (d, close) => {
       d.classList.add('touch');

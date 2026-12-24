@@ -430,9 +430,10 @@ footer.end { display: grid; justify-items: center; gap: 16px; opacity: 1; }
 .ft-txt p { font-size: 18px; line-height: 1.45; margin: 0 0 16px; }
 .ft-txt ul { list-style: none; display: flex; gap: 8px; padding: 0; margin: 0 0 22px; } .ft-txt li { font: 11px 'Silkscreen'; border: 2px solid var(--cy); color: var(--cy); padding: 5px 10px; border-radius: 99px; }
 .ft-btns { display: flex; gap: 12px; flex-wrap: wrap; }
-.ft-go, .ft-story { font: 700 17px 'Space Grotesk'; padding: 13px 22px; border: 3px solid var(--bk); cursor: pointer; text-decoration: none; color: var(--bk); box-shadow: 5px 5px 0 var(--cr); }
+.ft-go, .ft-story, .ft-fol { font: 700 17px 'Space Grotesk'; padding: 13px 22px; border: 3px solid var(--bk); cursor: pointer; text-decoration: none; color: var(--bk); box-shadow: 5px 5px 0 var(--cr); }
 .ft-go { background: var(--lm); rotate: -2deg; } .ft-story { background: var(--cy); rotate: 1deg; }
-.ft-go:hover, .ft-story:hover { translate: 0 -3px; }
+.ft-fol { background: var(--mg); rotate: -1deg; }
+.ft-go:hover, .ft-story:hover, .ft-fol:hover { translate: 0 -3px; }
 @media (max-width: 820px) { .ft-in { grid-template-columns: 1fr; } .ft-win { margin-right: 20px; } }
 @media (prefers-reduced-motion: reduce) { .ticker span, .ft-shots img + img, .s-os { animation: none; } }
 
