@@ -143,6 +143,7 @@ title: ME
 kind: 3d
 image: art/me.jpg
 video: art/me.mp4
+pages: art/me.mp4, art/me-still.jpg, art/me-made.mp4, art/me-wire.mp4
 big: yes
 edition: first
 tools: blender
