@@ -390,6 +390,10 @@ function build({ profile: P, hire: H, feature: F, github: G, pieces: ALL, order:
   window.FOLIO = { real: () => WORK().filter(p => !p.soon), openPiece, faves: () => [...faves], redraw: () => view === 'binder' ? drawBinder() : drawWall(),
     showShared: ids => { shared = ids.filter(id => byId[id]); if (!shared.length) return; setKind('shared'); toast(`✦ someone shared their binder with you: ${shared.length} card${shared.length > 1 ? 's' : ''} ✦`); $('work').scrollIntoView(); } };
   drawBinder(); startByte(); window.FUN?.ready();
+  // portfolio/#commissions opens straight to the work-with-me card (my links page uses it)
+  const toHire = () => { if (location.hash !== '#commissions' || !H.offers.length || document.querySelector('.viewer')) return;
+    $('work').scrollIntoView({ behavior: 'instant' }); openHire(); };
+  toHire(); addEventListener('hashchange', toHire);
 }
 
 fetch('work.txt', { cache: 'no-cache' }).then(r => { if (!r.ok) throw new Error(r.status); return r.text(); })
