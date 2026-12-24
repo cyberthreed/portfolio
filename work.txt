@@ -8,7 +8,7 @@
 #
 # piece lines you can use
 #   title:    the name on the card
-#   kind:     3d · digital · graphic · dev
+#   kind:     3d · pixel · digital · graphic · editorial · dev
 #   image:    a picture in the art folder, like art/my-piece.jpg
 #   video:    a looping video instead of a picture (mp4), like art/turntable.mp4   (great for 3D)
 #   model:    a 3D model visitors can spin (.glb), like art/my-model.glb          (3D only)
@@ -96,7 +96,8 @@ sticker: i built an OS ↓
 [everything]
 # the order of the "everything" pages, one title per line. 9 cards fill a page (my card is always first).
 # mix the kinds so the colors stay balanced. new pieces not listed here go at the end.
-poisoned pixels — my style
+poisoned pixels
+ME
 VEX
 Elsewhere OS
 Issue #01 — Bubblegum Bloodbath
@@ -104,7 +105,6 @@ chained
 PS3 cases
 liquid chrome angel
 byte.exe
-ME
 Videogame Vixen
 SkinMapper
 mini studio
@@ -113,7 +113,6 @@ bedazzled blackberry
 world's best talking stage
 another elf girl
 Being an artist who writes code
-poisoned pixels — retro study
 Special Issue starburst
 spiked
 ask lil wayne
@@ -123,6 +122,19 @@ photo strip
 name chain
 chrome elf
 ocean
+
+[piece]
+title: ME
+kind: 3d
+image: art/me.jpg
+video: art/me.mp4
+pages: art/me.mp4, art/me-still.jpg, art/me-made.mp4, art/me-wire.mp4
+big: yes
+edition: first
+tools: blender
+how: 12 seconds, 360 frames. every curl, chain and hood paw has physics, with custom toon shaders
+year: 2026
+note: me as an oc. wolf hood, tripps, black lip and a keyboard for a weapon. byte is unimpressed
 
 [piece]
 title: VEX
@@ -137,19 +149,6 @@ tools: blender
 how: 390 pieces, 611 bones (546 are just her hair), custom toon shaders, and every loc has physics
 year: 2026
 note: my punk oc. flip through for her dance, her story, how she's made and her wireframe
-
-[piece]
-title: ME
-kind: 3d
-image: art/me.jpg
-video: art/me.mp4
-pages: art/me.mp4, art/me-still.jpg, art/me-made.mp4, art/me-wire.mp4
-big: yes
-edition: first
-tools: blender
-how: 12 seconds, 360 frames. every curl, chain and hood paw has physics, with custom toon shaders
-year: 2026
-note: me as an oc. wolf hood, tripps, black lip and a keyboard for a weapon. byte is unimpressed
 
 [piece]
 title: mini studio
@@ -249,32 +248,18 @@ year: 2026
 note: two poses, one soft window light
 
 [piece]
-title: poisoned pixels — my style
-kind: digital
+title: poisoned pixels
+kind: pixel
 image: art/pixel-mine.jpg
-compare: art/pixel-retro.jpg | retro dense study | my style
+compare: art/pixel-retro.jpg | dense retro style | my style
 pixel: yes
 big: yes
 edition: first
 tools: aseprite
-hours: 6
-how: drew it my normal way first, then rebuilt it pixel by pixel
+hours: 14
+how: pixeled the same face twice. 6 hours in my style, 8 hours studying dense vintage game portraits
 year: 2026
-note: pixel study in Aseprite: my normal drawing style, pixelated
-
-[piece]
-title: poisoned pixels — retro study
-kind: digital
-image: art/pixel-retro.jpg
-compare: art/pixel-mine.jpg | my style | retro dense study
-pixel: yes
-edition: first
-tools: aseprite
-hours: 8
-how: studied dense vintage game portraits: tight dithering, fewer colors, more texture
-year: 2026
-note: pixel study in Aseprite: a retro, dense vintage style
-
+note: one girl, two pixel styles. drag the slider to swap between them
 
 [piece]
 title: Elsewhere OS

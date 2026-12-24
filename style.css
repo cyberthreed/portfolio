@@ -93,7 +93,7 @@
   .card .back { transform: rotateY(180deg); color: var(--cr); padding: 12px; justify-content: center; text-align: center;
     background: radial-gradient(rgba(255,43,214,.35) 1.4px, transparent 1.6px) 0 0/10px 10px, var(--pu); }
   .card.flipped { transform: rotateY(180deg); }
-  .k-3d { --frame: var(--cy); } .k-digital { --frame: var(--mg); } .k-graphic { --frame: var(--or); } .k-dev { --frame: var(--lm); } .k-me { --frame: var(--cr); }
+  .k-3d { --frame: var(--cy); } .k-pixel { --frame: var(--pu); } .k-digital { --frame: var(--mg); } .k-graphic { --frame: var(--or); } .k-dev { --frame: var(--lm); } .k-me { --frame: var(--cr); }
   .card .nm { display: flex; justify-content: space-between; align-items: center; font: 700 clamp(9px, 1vw, 12px)/1.1 'Space Grotesk'; padding: 2px 3px 5px; gap: 4px; }
   .card .nm small { font: 9px 'Silkscreen'; white-space: nowrap; }
   .card .pic { flex: 1; min-height: 0; border-radius: 4px; overflow: hidden; background: var(--bk); border: 2px solid var(--bk); }
@@ -222,7 +222,7 @@ nav.menu { align-items: center; flex-wrap: wrap; justify-content: flex-end; }
 .stamp.sr { left: 4px; right: 4px; text-align: center; background: linear-gradient(90deg, #ff2bd6, #22c8ff, #c6ff3d, #ff6a2b, #ff2bd6); background-size: 200%; animation: shine 3s linear infinite; rotate: 0deg; }
 @keyframes shine { to { background-position: 200% 0; } }
 .card.secret .front { background: linear-gradient(135deg, #ff2bd6, #22c8ff, #c6ff3d, #ff6a2b); background-size: 300% 300%; animation: shine 4s linear infinite; }
-.card.k-digital .holo { background: radial-gradient(circle at var(--mx) var(--my), rgba(255,255,255,.8), transparent 35%), radial-gradient(#fff 1px, transparent 1.6px) 0 0 / 7px 7px, radial-gradient(#ff2bd6 1px, transparent 1.6px) 3px 4px / 9px 9px; }
+.card.k-digital .holo, .card.k-pixel .holo { background: radial-gradient(circle at var(--mx) var(--my), rgba(255,255,255,.8), transparent 35%), radial-gradient(#fff 1px, transparent 1.6px) 0 0 / 7px 7px, radial-gradient(#ff2bd6 1px, transparent 1.6px) 3px 4px / 9px 9px; }
 .card.k-3d .holo { background: radial-gradient(circle at var(--mx) var(--my), rgba(255,255,255,.8), transparent 35%), linear-gradient(rgba(34,200,255,.7) 1px, transparent 1px) 0 0 / 12px 12px, linear-gradient(90deg, rgba(34,200,255,.7) 1px, transparent 1px) 0 0 / 12px 12px; }
 .card.k-graphic .holo { background: radial-gradient(circle at var(--mx) var(--my), rgba(255,255,255,.8), transparent 35%), radial-gradient(circle, #ff6a2b 30%, transparent 32%) 0 0 / 6px 6px; }
 .card.k-dev .holo { background: radial-gradient(circle at var(--mx) var(--my), rgba(255,255,255,.8), transparent 35%), repeating-linear-gradient(0deg, rgba(198,255,61,.6) 0 1px, transparent 1px 4px); }
@@ -386,7 +386,7 @@ body.party .work h2 { animation: hue 1.5s linear infinite; }
 .pk-f b { font: 700 13px/1.1 'Space Grotesk'; } .pk-f small { font: 9px 'Silkscreen'; }
 .pk-f .pic { flex: 1; min-height: 0; border: 2px solid var(--bk); border-radius: 5px; overflow: hidden; background: var(--bk); }
 .pk-f .pic img { width: 100%; height: 100%; object-fit: cover; display: block; } .pk-f.pix img { image-rendering: pixelated; }
-.pk.k-3d { --frame: var(--cy); } .pk.k-digital { --frame: var(--mg); } .pk.k-graphic { --frame: var(--or); } .pk.k-dev { --frame: var(--lm); }
+.pk.k-3d { --frame: var(--cy); } .pk.k-pixel { --frame: var(--pu); } .pk.k-digital { --frame: var(--mg); } .pk.k-graphic { --frame: var(--or); } .pk.k-dev { --frame: var(--lm); }
 .pk.rare.up .pk-f { box-shadow: 6px 6px 0 var(--bk), 0 0 40px 8px rgba(255,255,255,.55); }
 .pk.rare.up .pk-f::after { content: ''; position: absolute; inset: 0; border-radius: 10px; mix-blend-mode: color-dodge; opacity: .5; pointer-events: none; background: linear-gradient(115deg, #ff2bd6, #22c8ff, #c6ff3d, #ff6a2b, #ff2bd6) 0 0 / 300% 100%; animation: foil 2s linear infinite; }
 .pk-btns { display: flex; gap: 10px; flex-wrap: wrap; justify-content: center; }

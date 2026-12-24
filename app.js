@@ -1,8 +1,8 @@
 // ୨୧ cyber's portfolio ୨୧
 'use strict';
 
-const KINDS = { all: 'everything', '3d': '3D art', digital: 'digital art', graphic: 'graphic design', editorial: 'magazines & editorials', dev: 'dev work' };
-const REAL = ['3d', 'digital', 'graphic', 'editorial', 'dev'];
+const KINDS = { all: 'everything', '3d': '3D art', pixel: 'pixel art', digital: 'digital art', graphic: 'graphic design', editorial: 'magazines & editorials', dev: 'dev work' };
+const REAL = ['3d', 'pixel', 'digital', 'graphic', 'editorial', 'dev'];
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const safeUrl = u => /^(https?:|mailto:)/i.test(u || '') || /^[\w-]+\/$/.test(u || '') ? u : '';
 const safeFile = u => /^[\w./ -]+$/.test(u || '') && !/\.\./.test(u) && u !== 'none' ? u : '';
@@ -316,7 +316,7 @@ function build({ profile: P, hire: H, feature: F, github: G, pieces: ALL, order:
         <span class="pic hirepic"><b>${esc((H.open || 'open for work').replace(/\s*✦\s*$/, ''))}</b>${H.offers.slice(0, 3).map(o => `<span>${esc(o[0])}</span>`).join('')}</span><span class="ty"><span>commissions</span><span>tap me</span></span><span class="holo"></span></span></button></div>`;
     if (p.kind === 'guest') return `<div class="pocket"><button class="card k-guest" data-id="guest" aria-label="sign the guestbook"><span class="face front"><span class="nm"><span class="t">guestbook</span><small>✎</small></span>
         <span class="pic gbpic">${store.get('guest', []).slice(-6).map(g => `<i>${esc(g.s)}</i>`).join('') || '<i>✦</i><i>♡</i><i>☆</i>'}<b>leave a sticker</b></span><span class="ty"><span>the back page</span><span>sign it</span></span></span></button></div>`;
-    const rare = p.big || p.kind === 'me', lab = p.kind === 'me' ? 'the artist' : ({ '3d': '3D', digital: 'digital', graphic: 'graphic', editorial: 'editorial', dev: 'dev' }[p.kind] || KINDS[p.kind]), k = p.soon ? 'soon' : p.kind;
+    const rare = p.big || p.kind === 'me', lab = p.kind === 'me' ? 'the artist' : ({ '3d': '3D', pixel: 'pixel art', digital: 'digital', graphic: 'graphic', editorial: 'editorial', dev: 'dev' }[p.kind] || KINDS[p.kind]), k = p.soon ? 'soon' : p.kind;
     const fav = (p.kind === 'me' || p.soon) ? '' : `<button class="fav ${faves.has(p.id) ? 'on' : ''}" data-fav="${p.id}" aria-pressed="${faves.has(p.id)}" aria-label="keep ${esc(p.title)}">${faves.has(p.id) ? '♥' : '♡'}</button>`;
     const back = p.kind === 'me' ? `<span class="bt">${esc(p.title)}</span><span class="bn">${esc(p.note)}</span>`
       : `<span class="bt">${esc(p.title)}</span>${p.tools ? `<span class="bs"><b>tools</b>${esc(p.tools)}</span>` : ''}${p.hours ? `<span class="bs"><b>hours</b>${esc(p.hours)}</span>` : ''}${p.year ? `<span class="bs"><b>year</b>${esc(p.year)}</span>` : ''}${p.how ? `<span class="bn">✎ ${esc(p.how)}</span>` : `<span class="bn">${esc(p.note)}</span>`}<span class="open">${p.case ? 'read the story ↗' : 'open it ↗'}</span>`;
