@@ -68,14 +68,14 @@ Everything lives in **`work.txt`**. Every piece is a block like this:
 
 ```
 [piece]
-title: poisoned pixels
+title: my pixel piece
 kind: pixel
-image: art/pixel-mine.jpg
-compare: art/pixel-retro.jpg | dense retro style | my style
+image: art/my-piece.jpg
+compare: art/other-version.jpg | before | after
 pixel: yes
 big: yes
 year: 2026
-note: one girl, two pixel styles. drag the slider to swap between them
+note: one line about it
 ```
 
 1. Drop the picture in the **`art`** folder.

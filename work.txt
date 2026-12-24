@@ -96,14 +96,16 @@ sticker: i built an OS ↓
 [everything]
 # the order of the "everything" pages, one title per line. 9 cards fill a page (my card is always first).
 # mix the kinds so the colors stay balanced. new pieces not listed here go at the end.
-poisoned pixels
+goth girl
 ME
 VEX
+clown boy
 Elsewhere OS
 Issue #01 — Bubblegum Bloodbath
 chained
 PS3 cases
 liquid chrome angel
+Eid
 byte.exe
 Videogame Vixen
 SkinMapper
@@ -248,18 +250,35 @@ year: 2026
 note: two poses, one soft window light
 
 [piece]
-title: poisoned pixels
+title: goth girl
 kind: pixel
-image: art/pixel-mine.jpg
-compare: art/pixel-retro.jpg | dense retro style | my style
+image: art/pixel-goth.gif
 pixel: yes
 big: yes
-edition: first
 tools: aseprite
-hours: 14
-how: pixeled the same face twice. 6 hours in my style, 8 hours studying dense vintage game portraits
+how: 14 hand-drawn frames on a 96x144 canvas
 year: 2026
-note: one girl, two pixel styles. drag the slider to swap between them
+note: a commission. skull boots, fishnets and curls, animated frame by frame
+
+[piece]
+title: clown boy
+kind: pixel
+image: art/pixel-clown.png
+pixel: yes
+big: yes
+tools: aseprite
+year: 2026
+note: a commissioned portrait: ginger curls, a star eye and a lot of attitude
+
+[piece]
+title: Eid
+kind: pixel
+image: art/pixel-eid.gif
+pixel: yes
+big: yes
+tools: aseprite
+year: 2026
+note: the main character of my game Elsewhere, in her paint-stained jacket
 
 [piece]
 title: Elsewhere OS
