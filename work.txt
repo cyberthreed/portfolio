@@ -1,0 +1,406 @@
+# ୨୧ cyber's portfolio ୨୧
+# this one file fills the whole site. change it, push, done.
+#
+# how it works
+#   lines starting with # are notes (the site ignores them)
+#   [profile] is you. every [piece] is one card in the binder / one tile on the wall.
+#   each line is   name: value
+#
+# piece lines you can use
+#   title:    the name on the card
+#   kind:     3d · digital · graphic · dev
+#   image:    a picture in the art folder, like art/my-piece.jpg
+#   video:    a looping video instead of a picture (mp4), like art/turntable.mp4   (great for 3D)
+#   model:    a 3D model visitors can spin (.glb), like art/my-model.glb          (3D only)
+#   compare:  a second picture + two labels for the before/after slider
+#             compare: art/other.jpg | the left label | the right label
+#   pixel:    yes  = keep the pixels crisp (pixel art)
+#   big:      yes  = double-size tile on the wall + a shiny ★★★ card in the binder
+#   link:     where "open it" goes (dev work: the live thing)
+#   year:     2026
+#   note:     one line about it
+#
+#   tools:    what you used        hours: how long        how: one line on how you made it
+#   edition:  first  = a "1st ED." stamp        secret: yes = hidden until a visitor flips 5 cards
+#   pages:    a, b, c  = a magazine you flip through (pictures or .mp4 videos)        sprite: art/sheet.png | 4  = animated sprite sheet
+#   case problem / case sketches / case how / case result  = turns "open it" into a full case study
+#
+# [hire] is the work-with-me card:  offer: what | price | how long
+# [feature] is the big spot under the hero (Elsewhere OS right now)
+# [github] is the my-github section:  user: / org: / say: / pin: owner/repo | one line about it
+#   stars, language and "pushed X days ago" fill in live from GitHub
+#
+# a kind with no pieces yet shows a "coming soon" card by itself.
+
+[profile]
+name: cyber
+hello: HI! I'M CYBER
+does: 3D · digital art · graphic design · dev ✦
+badge: open for work!
+about: i make *3D art*, *pixels* and whole apps, all to make the internet fun again.
+tools 3D: blender, zbrush, marvelous designer, clo3d, character creator, substance painter
+tools 2D: photoshop, illustrator, aseprite, clip studio, lightroom
+tools motion & design: after effects, premiere pro, indesign, figma, canva
+tools code: html5, css3, javascript, typescript, python, c++, react, electron, godot
+links: https://cyberthreed.github.io
+shop: coming soon
+
+[github]
+user: cyberthreed
+org: CyberStudiosTM
+say: my github is a whole portfolio on its own. almost everything i build is open source, so come read the code ✦
+pin: CyberStudiosTM/Elsewhere-OS | my frutiger aero Windows 11 shell. yes, a real OS shell
+pin: cyberthreed/cy-o-matic | a pixel vending machine that drops my blinkies + wallpapers. insert coin
+pin: cyberthreed/pocket-diva | a y2k flip phone where byte texts u with attitude. lip gloss snake included
+pin: cyberthreed/cnt-o-meter | pixel judges score ur outfit + the crowd goes feral. photo never leaves ur device
+pin: cyberthreed/cyber-hotline | 1-900-CYBER: mystic byte (a cat) reads ur cards. free call, expensive vibes
+pin: cyberthreed/CyberStudios-HQ | my cute local-first planner + dashboard
+pin: CyberStudiosTM/PalettePilot | an OKLCH palette editor for browsers and Windows
+pin: CyberStudiosTM/CloudTerminal | a pastel terminal with themes you can import
+pin: CyberStudiosTM/GhostPort | a tiny forensic CLI for local ports
+pin: cyberthreed/CyberStudios-ModKit | my open-source inZOI mods
+pin: CyberStudiosTM/ModManifest | metadata auditing for Sims 4 + inZOI mods
+pin: cyberthreed/CyberStudios | the CyberStudios wiki, the whole thing
+
+[hire]
+title: work with me
+open: open for commissions ✦
+offer: 3D art & renders | DM for prices | 2–3 weeks
+offer: pixel portraits | DM for prices | 1 week
+offer: graphic design & promo | DM for prices | 1–2 weeks
+offer: websites & apps | let's talk | depends
+contact: https://cyberthreed.github.io
+
+
+[feature]
+# the big spot under the hero: a little desktop with a taskbar.
+# app: name | pictures (comma between) | what it is.   more than one picture = they swap like skins. all gifs = a grid
+label: now building
+title: Elsewhere OS
+tagline: i built a whole little world that makes the internet fun again: a messenger, homepages, a photo studio, a skin maker and a media player, all skinnable, all free.
+app: Messenger | art/ew-messenger-pink.webp, art/ew-messenger-chat.jpg, art/ew-messenger-skins.webp, art/ew-messenger.jpg, art/ew-messenger-virus.webp | the heart of it. my Elsewhere friends, Instagram DMs and Discord servers in one glossy buddy list, with away messages, nudges and whatever skin you're feeling.
+app: Profiles | art/ew-prof-cover.jpg, art/ew-prof-bubblegum.jpg, art/ew-prof-transmit.jpg, art/ew-prof-otherworld.jpg, art/ew-prof-shrine.jpg, art/ew-prof-scene.jpg | a homepage that's actually yours again. these are my real pages on Elsewhere: a PS3 case, bubblegum, a transmission, a haunted otherworld, a shrine and a scene page. every one is hand-made.
+app: Creative Studio | art/ew-studio.jpg | my old-web photo editor: stickers, frames, glitter text, blinkies and a whole library of web treasures to decorate your pics.
+app: SkinMapper | art/ew-skinmapper.jpg | make your own skin for any Elsewhere window, then wear it or share it with everyone.
+app: Media Player | art/ew-pl-butterfly.webp, art/ew-pl-candy-heart-attack.webp, art/ew-pl-bubble.webp, art/ew-pl-video.webp, art/ew-pl-candy-lollipop-fm.webp, art/ew-pl-dreamdisc.webp, art/ew-pl-candy-varsity-vixen.webp, art/ew-pl-garden.webp, art/ew-pl-candy-rainbow-rampage.webp, art/ew-pl-liquid.webp, art/ew-player.jpg | music and video in one player, with glossy skins you can build yourself in the player editor.
+app: Web Treasures | art/os-wt-01.gif, art/os-wt-02.gif, art/os-wt-03.gif, art/os-wt-04.gif, art/os-wt-05.gif, art/os-wt-06.gif, art/os-wt-07.gif, art/os-wt-08.gif, art/os-wt-09.gif, art/os-wt-10.gif, art/os-wt-11.gif, art/os-wt-12.gif | a library of old-web graphics: blinkies, dolls, stamps and glitter. every one is credited to its original creator.
+chips: windows, mac, web, no ads, no feed
+link: https://elsewhereos.online
+button: try it free
+story: Elsewhere OS
+sticker: i built an OS ↓
+
+[everything]
+# the order of the "everything" pages, one title per line. 9 cards fill a page (my card is always first).
+# mix the kinds so the colors stay balanced. new pieces not listed here go at the end.
+poisoned pixels — my style
+VEX
+Elsewhere OS
+Issue #01 — Bubblegum Bloodbath
+chained
+PS3 cases
+liquid chrome angel
+byte.exe
+ME
+Videogame Vixen
+SkinMapper
+mini studio
+Antagonist — in ASCII
+bedazzled blackberry
+world's best talking stage
+another elf girl
+Being an artist who writes code
+poisoned pixels — retro study
+Special Issue starburst
+spiked
+ask lil wayne
+the machine dreams of angels
+chin up
+photo strip
+name chain
+chrome elf
+ocean
+
+[piece]
+title: VEX
+kind: 3d
+link: https://www.instagram.com/p/DhVsGVjntf_/
+image: art/3d-vex.jpg
+video: art/3d-vex.mp4
+pages: art/3d-vex.mp4, art/3d-vex-story.jpg, art/3d-vex-made.mp4, art/3d-vex-wire.mp4
+big: yes
+edition: first
+tools: blender
+how: 390 pieces, 611 bones (546 are just her hair), custom toon shaders, and every loc has physics
+year: 2026
+note: my punk oc. flip through for her dance, her story, how she's made and her wireframe
+
+[piece]
+title: ME
+kind: 3d
+image: art/me.jpg
+video: art/me.mp4
+big: yes
+edition: first
+tools: blender
+how: 12 seconds, 360 frames. every curl, chain and hood paw has physics, with custom toon shaders
+year: 2026
+note: me as an oc. wolf hood, tripps, black lip and a keyboard for a weapon. byte is unimpressed
+
+[piece]
+title: mini studio
+kind: 3d
+image: art/3d-mini-studio.jpg
+big: yes
+tools: blender
+year: 2026
+note: a tiny isometric art studio from my game Elsewhere, with my pixel Eid standing in the middle of it
+
+[piece]
+title: world's best talking stage
+kind: 3d
+image: art/3d-ts-close.jpg
+pages: art/3d-ts-close.jpg, art/3d-ts-full.jpg, art/3d-ts-final.jpg, art/3d-ts-face.jpg, art/3d-ts-bust.jpg, art/3d-ts-model.jpg, art/3d-ts-body.jpg, art/3d-ts-tpose.jpg
+big: yes
+year: 2026
+note: from the t-pose to the final mirror pic — flip through how i built her
+
+[piece]
+title: chained
+kind: 3d
+image: art/3d-chained.jpg
+big: yes
+edition: first
+year: 2026
+note: a chrome 3D portrait: elf ears, chains through the mouth, piercings and a lot of sparkle
+
+[piece]
+title: liquid chrome angel
+kind: 3d
+image: art/3d-angel.jpg
+big: yes
+year: 2026
+note: an angel wrapped in liquid chrome, floating in melted holo
+
+[piece]
+title: bedazzled blackberry
+kind: 3d
+image: art/3d-blackberry.jpg
+year: 2026
+note: a rhinestone blackberry in a chrome flame stand. offers welcum
+
+[piece]
+title: spiked
+kind: 3d
+image: art/3d-skull.jpg
+year: 2026
+note: a spiked chrome skull caught in a mess of chains
+
+[piece]
+title: ocean
+kind: 3d
+image: art/3d-ocean.jpg
+video: art/3d-ocean.mp4
+year: 2024
+note: a stormy night sea and one lonely buoy, simulated and rendered
+
+[piece]
+title: another elf girl
+kind: 3d
+image: art/3d-elf-garage.jpg
+pages: art/3d-elf-garage.jpg, art/3d-elf-close.jpg, art/3d-elf-1.jpg, art/3d-elf-2.jpg, art/3d-elf-3.jpg
+big: yes
+tools: blender
+year: 2025
+note: another elf girl i made in blender, playing with lighting and camera angles
+
+[piece]
+title: chrome elf
+kind: 3d
+image: art/3d-chrome-elf.jpg
+tools: blender
+year: 2025
+note: an elf girl melting into liquid chrome
+
+[piece]
+title: ask lil wayne
+kind: 3d
+image: art/3d-tank.jpg
+year: 2026
+note: a ribbed tank top, modeled and printed in 3D
+
+[piece]
+title: name chain
+kind: 3d
+image: art/3d-chain.jpg
+year: 2026
+note: a gold script name necklace, every link modeled
+
+[piece]
+title: chin up
+kind: 3d
+image: art/3d-chin-1.jpg
+pages: art/3d-chin-1.jpg, art/3d-chin-2.jpg
+year: 2026
+note: two poses, one soft window light
+
+[piece]
+title: poisoned pixels — my style
+kind: digital
+image: art/pixel-mine.jpg
+compare: art/pixel-retro.jpg | retro dense study | my style
+pixel: yes
+big: yes
+edition: first
+tools: aseprite
+hours: 6
+how: drew it my normal way first, then rebuilt it pixel by pixel
+year: 2026
+note: pixel study in Aseprite: my normal drawing style, pixelated
+
+[piece]
+title: poisoned pixels — retro study
+kind: digital
+image: art/pixel-retro.jpg
+compare: art/pixel-mine.jpg | my style | retro dense study
+pixel: yes
+edition: first
+tools: aseprite
+hours: 8
+how: studied dense vintage game portraits: tight dithering, fewer colors, more texture
+year: 2026
+note: pixel study in Aseprite: a retro, dense vintage style
+
+
+[piece]
+title: Elsewhere OS
+kind: dev
+image: art/ew-messenger-chat.jpg
+big: yes
+link: https://elsewhereos.online
+tools: typescript, react, rust, tauri, supabase, photoshop
+case problem: the internet got efficient and stopped being fun. every app looks the same, everything is a feed, and nothing on your screen feels like yours. i missed customizable messengers, personal websites, desktop pets and downloadable themes. i missed software that felt like it belonged to the person using it. so i started building it.
+case numbers: 29 | public updates in 22 days, 50,000+ | lines of code, 190+ | automated tests, 200+ | web treasures, 18 | music players to wear, 0 | ads
+# one chapter per line: chapter: title | the story (\n starts a new paragraph) | pictures (comma between)
+chapter: where it started | i'm an artist first. when i look at an app i think about composition, atmosphere, texture and how it feels to touch, not only what it does. a window animation is an artistic decision. so is a sound.\nso Elsewhere began with a look before any code: glossy blue glass (it's dressed in this page's colors here), bubbles, lilies, an old start menu and a glass butterfly instead of a logo. i call it Elsewhaero. i went through direction boards for the logo, the icons and the whole desktop until one felt like a place i wanted to live in. | art/ew-board-desktop.webp, art/ew-board-logo.webp, art/ew-board-icons.webp, art/ew-board-messenger.webp
+chapter: the messenger | the first thing i built was the thing i missed most: a real buddy list. it has away messages, nudges, group chats, sign on sounds and what you're listening to on Spotify.\nthe hard part is that everyone's friends live in different apps. so one buddy list holds my Elsewhere friends, my Instagram DMs and my Discord servers, with tabs to switch between them. underneath, each one works in a completely different way. on screen, it's just your friends. | art/ew-messenger-chat.jpg, art/ew-messenger-pink.webp, art/ew-messenger.jpg
+chapter: skins you can really wear | changing a color isn't a skin. i wanted the shape, the buttons and the patterns to change too, without breaking the app inside.\nmy first skins were coded by hand, and each one needed its own copy of the messenger. that doesn't scale, so i built a skin engine where a skin is only art and settings. it can't touch your messages, and one skin dresses every window.\nthen i pushed it further: ten skins shaped like imaginary gadgets, where the whole app sits inside the screen of a device. | art/ew-messenger-skins.webp, art/ew-device-candycall.webp, art/ew-device-butterfly.webp, art/ew-device-dreambeacon.webp
+chapter: SkinMapper | i didn't want to be the only person who could make skins. SkinMapper is the editor: pick a part of the window, drop your art on it, pick your colors and watch it change live on a real buddy list.\nit saves as one small file you can wear, send to a friend or share with everyone. | art/ew-skinmapper.jpg, art/ew-player.jpg
+chapter: Creative Studio | a digital art desk for decorating pictures the way we used to. there's a photo booth, stickers, frames, glitter, stationery, stamps, filters and collage, on layers with undo.\nit cuts out backgrounds, even on GIFs, and exports to the size you need for a post, story or reel. | art/ew-studio.jpg
+chapter: a homepage that's yours | profiles started as two layouts and turned into a website builder. you can drag anything anywhere, rotate it, layer it and animate it, over up to 13 pages, with a guestbook, a Top 8, a profile song and little widgets like a pocket pet you have to feed.\nif you code, you can write the whole page yourself. if you don't, you can type something like "sparkly pink heading and falling hearts" and it writes the code for you.\nevery page pictured here is one of my real ones. | art/ew-prof-scene.jpg, art/ew-prof-bubblegum.jpg, art/ew-prof-otherworld.jpg, art/ew-prof-transmit.jpg, art/ew-prof-shrine.jpg, art/ew-prof-cover.jpg
+chapter: the media player | one player for music and video, and it's never a rectangle. you can play your songs on a butterfly, a bubble, a crystal heart with skulls or a lollipop.\nthe window really is that shape, and your desktop shows through around it. every button works, the visualizer moves with the music, and you can build your own player in SkinMapper. | art/ew-pl-butterfly.webp, art/ew-pl-candy-heart-attack.webp, art/ew-pl-dreamdisc.webp, art/ew-pl-candy-lollipop-fm.webp, art/ew-pl-garden.webp, art/ew-pl-candy-varsity-vixen.webp
+chapter: web treasures + brb.exe | web treasures is a library of over 200 old-web graphics: blinkies, dolls, dividers, buttons and stamps, for your chats, pages and pictures. they belong to the people who made them, so there's a link to have anything credited or removed.\nbrb.exe brings away messages back. write yours, style it, sticker it and save it as a card for your story. there are 47 card styles. | art/os-wt-01.gif, art/os-wt-02.gif, art/os-wt-05.gif, art/os-wt-07.gif
+chapter: the desktop | this is the big one, and it's why it's called an OS. it's a shell that goes over Windows: my own taskbar, start menu, desktop, control panel, notifications and sounds, running your real apps.\nWindows keeps doing its job underneath, and everything you see is Elsewhere. seven phases are built so far. it isn't out yet. i'm still living in it and fixing it. | art/ew-board-messenger.webp
+solved: when a new account signed in, nothing happened. the last setup steps were hiding in a menu nobody would open. | now signing in opens setup for you.
+solved: 15 of my player skins had their edges chopped off, wings and bows included. | i cut every one again from the full artwork and lined every button back up.
+solved: photo-heavy homepages kept hitting the size limit. | i gave pictures their own storage, so a page can be as decorated as you want.
+solved: on the Mac version, the sign in was switched off. | i fixed the build, and now it stops itself if anything is missing.
+solved: remembering your password has to be safe. | it stays in your computer's own secure vault, never in a file.
+when: nov 19 | the first messenger builds
+when: nov 21 | first public update, and the app starts updating itself
+when: nov 22 | Creative Studio, SkinMapper and group chats
+when: nov 25 | profiles, Top Friends and guestbooks
+when: nov 26 | the page designer, widgets and the code generator
+when: nov 27 | the media player
+when: dec 3 | Elsewhere in your browser and on your phone
+when: dec 10 | brb.exe and Elsewhere Home, with journals and communities
+when: dec 11 | the first piece of the desktop: my own taskbar
+when: dec 13 | the desktop reaches phase seven
+case result: Elsewhere Messenger is free on Windows and Mac, it updates itself, and it runs in a browser for everyone else. no ads, no feed deciding what you see, and the code is public. it's still a beta and i'm still building it. next is finishing the desktop, so the whole computer can feel like somewhere else.
+year: 2026
+note: my whole desktop world — open it for the full story
+[piece]
+title: Videogame Vixen
+kind: digital
+image: art/glitter.png
+tools: photoshop
+year: 2026
+note: glitter lettering
+
+[piece]
+title: byte.exe
+kind: dev
+image: art/byte-still.png
+sprite: art/byte-play.png | 4
+pixel: yes
+link: https://cyberthreed.github.io/CyberStudios/byte/
+tools: electron, aseprite
+how: a desktop pet that lives on your screen. Byte is drawn frame by frame
+year: 2026
+note: a desktop pet you can play with — he's alive in the card
+
+[piece]
+title: Special Issue starburst
+kind: digital
+image: art/starburst.png
+tools: photoshop
+year: 2026
+note: hand-made collage asset
+
+[piece]
+title: SkinMapper
+kind: dev
+image: art/ew-skinmapper.jpg
+link: https://elsewhereos.online
+tools: react, typescript
+year: 2026
+note: the skin maker i built into Elsewhere
+
+
+[piece]
+title: photo strip
+kind: digital
+image: art/photostrip.png
+secret: yes
+tools: photoshop
+year: 2026
+note: you found the secret rare ✦ it only shows up after you flip five cards
+
+[piece]
+title: Being an artist who writes code
+kind: editorial
+image: art/ed-artist-01.jpg
+pages: art/ed-artist-01.jpg, art/ed-artist-02.jpg, art/ed-artist-03.jpg, art/ed-artist-04.jpg, art/ed-artist-05.jpg, art/ed-artist-06.jpg
+year: 2026
+note: my blog editorial on why i'm building Elsewhere
+
+[piece]
+title: PS3 cases
+kind: graphic
+image: art/ed-ps3-bbb.jpg
+pages: art/ed-ps3-bbb.jpg, art/ed-ps3-elsewhere.jpg
+year: 2026
+note: Bubblegum Bloodbath and Elsewhere as PS3 game cases
+
+[piece]
+title: Issue #01 — Bubblegum Bloodbath
+kind: editorial
+image: magazine/magcover.jpg
+pages: magazine/magcover.jpg, magazine/mag04.jpg, magazine/mag05.jpg, magazine/mag06.jpg, magazine/mag07.jpg, magazine/mag08.jpg, magazine/mag09.jpg, magazine/mag10.jpg, magazine/mag11.jpg, magazine/mag12.jpg, magazine/mag13.jpg, magazine/mag14.jpg, magazine/mag15.jpg, magazine/mag16.jpg, magazine/mag17.jpg, magazine/mag18.jpg, magazine/mag19.jpg, magazine/magback.jpg
+link: magazine/
+big: yes
+tools: photoshop, illustrator, indesign
+year: 2026
+note: my horror magazine of the internet. flip it here, or open the full page-turning version
+
+[piece]
+title: Antagonist — in ASCII
+kind: digital
+image: art/ascii-antagonist.jpg
+video: art/ascii-antagonist.mp4
+big: yes
+edition: first
+tools: python, pillow, numpy, javascript
+how: i wrote a renderer that rebuilds the drawing out of real typed glyphs, then animated the wind, lightning and blinking in the browser
+year: 2026
+note: an animated ASCII version of @2.grotesque's original manga illustration. every line is a letter
+
+[piece]
+title: the machine dreams of angels
+kind: digital
+image: art/ascii-angel.jpg
+video: art/ascii-angel.mp4
+tools: python, opencv, numpy, pillow
+how: edge-aware ASCII i wrote in python: density plus directional glyphs, 400 columns wide
+year: 2026
+note: gothic ASCII study: breathing wings and a broken halo, all made of characters

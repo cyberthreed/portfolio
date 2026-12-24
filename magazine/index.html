@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Issue #01 · Bubblegum Bloodbath — cyber</title>
+<meta name="description" content="Issue #01 of my horror magazine of the internet. flip through it.">
+<link rel="icon" href="../byte.svg">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Special+Elite&family=Rubik+Wet+Paint&display=swap">
+<link rel="stylesheet" href="issue-one.css">
+<style>
+  html, body { overflow: auto; }
+  .io { min-height: 100vh; }
+  .io-back-link { position: fixed; left: 14px; top: 14px; z-index: 5; font: 400 15px Anton, sans-serif; letter-spacing: .06em; text-transform: uppercase; color: #120a0e; text-decoration: none; padding: 8px 14px 7px; background: linear-gradient(#ffb3dd, #f0479f 45%, #cc137a 55%, #ef5aa8); border: 2px solid #5c0634; border-radius: 999px; box-shadow: 0 3px 0 #5c0634; }
+  .io-back-link:hover { filter: brightness(1.1); }
+  .io-head { padding-top: 34px; }
+  /* phones: shrink the book so the open spread fits */
+  @media (max-width: 900px) { .io-stage { transform: scale(calc((100vw - 140px) / 760)); transform-origin: top center; height: calc(475px * (100vw - 140px) / 760); } .io-head h1 { font-size: 56px; } }
+  @media (max-width: 520px) { .io-stage { gap: 4px; } .io-btn { width: 40px; height: 40px; } }
+</style></head>
+<body>
+<a class="io-back-link" href="../">← my portfolio</a>
+<div class="io">
+  <header class="io-head">
+    <div class="io-kick">The horror magazine of the internet!</div>
+    <h1>Issue <span>#01</span></h1>
+    <p>Spring 2005 · special issue · <b>Bubblegum Bloodbath</b></p>
+  </header>
+  <div class="io-stage">
+    <button class="io-btn io-prev" type="button" aria-label="Previous page">◀</button>
+    <div class="io-book" id="book"></div>
+    <button class="io-btn io-next" type="button" aria-label="Next page">▶</button>
+  </div>
+  <div class="io-foot"><span id="where">Cover</span><small>click a page or use ◀ ▶ to flip</small></div>
+</div>
+<script src="issue-one.js"></script>
+</body></html>

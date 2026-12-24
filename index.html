@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>cyber — portfolio</title>
+<meta name="description" content="hi, i'm cyber ✦ my 3D art, digital art, graphic design and dev work.">
+<!-- link previews: what Instagram / Discord / X / iMessage show when you paste the link -->
+<meta property="og:type" content="website"><meta property="og:title" content="HI! I'M CYBER ✦ portfolio"><meta property="og:description" content="3D · digital art · graphic design · dev — come flip through my binder">
+<meta property="og:image" content="https://cyberthreed.github.io/portfolio/art/share.jpg"><meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0c0610">
+<link rel="icon" href="byte.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bagel+Fat+One&family=Space+Grotesk:wght@400;600;700&family=Silkscreen&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=34">
+</head>
+<body>
+<a class="skip" href="#work">skip to the work</a>
+<header class="top"><a class="logo" href="#" id="logo">cyber</a>
+  <nav class="menu" aria-label="main"><button class="pill" id="favBtn" aria-pressed="false">♡ my binder (0)</button><button class="pill" id="soundBtn" aria-pressed="false" hidden>🔇 sound off</button><button class="pill" id="toyBtn">🧸<span class="wd"> toybox</span></button><a href="#work">work</a><a href="magazine/" class="maglink">magazine ✦</a><a href="#github" class="ghlink">github ✦</a><a href="https://cyberthreed.github.io/CyberStudios/" target="_blank" rel="noopener">wiki</a><a href="#" id="shopLink">shop</a><a href="#about">about</a></nav></header>
+
+<section class="hero" id="hero">
+  <div class="burst" aria-hidden="true"></div>
+  <div class="portrait" id="portrait"><video id="heroVid" src="art/me.mp4" poster="art/me.jpg" muted loop playsinline preload="auto" aria-label="me in 3D: i flip a computer into the air, smash it with a keyboard and blow a bubblegum bubble. tap to pause"></video></div>
+  <div class="sticker s-hi" data-drag id="sHello">HI! I'M CYBER</div>
+  <div class="sticker s-small s-what" data-drag id="sDoes"></div>
+  <div class="sticker s-star" data-drag id="sBadge"></div>
+  <a class="sticker s-os" href="#feature" id="sOS">i built an OS ↓</a>
+  <div class="hint">psst — the stickers come off. drag them</div>
+</section>
+
+<section class="feature" id="feature" hidden aria-label="featured project"></section>
+
+<main class="work" id="work">
+  <h2>the work</h2>
+  <div class="views" id="views" role="group" aria-label="how to look at the work"><button data-v="binder" aria-pressed="true">🃏 the binder</button><button data-v="wall" aria-pressed="false">🧱 the wall</button></div>
+  <button class="packbtn" id="packBtn">🎁 open a pack</button>
+  <div class="tabs" id="tabs" role="group" aria-label="filter by kind"></div>
+  <div class="wall" id="wall" hidden></div>
+  <div class="bview" id="bview"><div class="spread" id="spread"></div>
+    <div class="ctrl"><button id="prev">← back</button><span class="count" id="count" aria-live="polite"></span><button id="next">next →</button></div></div>
+</main>
+
+<section class="gh" id="github" hidden aria-label="my github"></section>
+
+<section class="about" id="about">
+  <div class="say" id="aboutText"></div>
+  <div id="tools"></div>
+</section>
+<footer class="end">
+  <div class="counter" aria-label="visit counter"><small>you've visited</small><span id="hits">000001</span><small>times</small></div>
+  <div class="ring"><a href="#" data-ring="-1">« prev</a><b>✦ cyberstudios webring ✦</b><a href="#" data-ring="1">next »</a></div>
+  <div class="b88" aria-label="little buttons"><span class="x1">✦ CYBER<br>STUDIOS</span><span class="x2">elsewhere<br>OS</span><span class="x3">BYTE<br>approved</span><span class="x4">hand<br>made ♡</span><span class="x5">made w/<br>aseprite</span><span class="x6">best viewed<br>w/ eyes</span></div>
+  <a id="linksLink" href="https://cyberthreed.github.io">♡ all my links</a> · <a href="https://github.com/cyberthreed" target="_blank" rel="noopener">⌨ my github</a> · <a href="https://cyberthreed.github.io/CyberStudios/" target="_blank" rel="noopener">✦ the CyberStudios wiki</a> · made by me</footer>
+
+<script src="app.js?v=31"></script>
+<script src="fun.js?v=26"></script>
+</body>
+</html>
