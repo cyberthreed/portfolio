@@ -288,7 +288,7 @@ function build({ profile: P, hire: H, feature: F, github: G, pieces: ALL, order:
   // "everything" follows the [everything] list in work.txt; anything not on the list goes after it
   const spot = p => { const i = ORDER.indexOf(p.title.toLowerCase()); return i < 0 ? 1e6 : i; }, MIXED = () => WORK().map((p, i) => [spot(p), i, p]).sort((a, b) => a[0] - b[0] || a[1] - b[1]).map(x => x[2]);
   const byId = Object.fromEntries(ALL.map(p => [p.id, p]));
-  const ME = { id: 'me', title: P.name || 'me', kind: 'me', img: 'art/me-bubble.jpg', note: P.does || '' };
+  const ME = { id: 'me', title: 'ME', kind: 'me', img: 'art/me-bubble.jpg', note: P.does || '' };
   const HIRE = { id: 'hire', title: H.title || 'work with me', kind: 'hire' }, GB = { id: 'guest', title: 'guestbook', kind: 'guest' };
   let faves = new Set(store.get('faves', [])), shared = [], kind = 'all', view = 'binder', at = 0; const flippedIds = new Set();
   const favBtn = $('favBtn'), showFav = () => { favBtn.innerHTML = `♡<span class="wd"> my binder</span> (${faves.size})`; favBtn.setAttribute("aria-label", `my binder, ${faves.size}`); favBtn.setAttribute('aria-pressed', kind === 'faves'); }; showFav();

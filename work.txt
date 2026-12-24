@@ -94,38 +94,44 @@ story: Elsewhere OS
 sticker: i built an OS ↓
 
 [everything]
-# the order of the "everything" pages, one title per line. 9 cards fill a page (my card is always first).
-# mix the kinds so the colors stay balanced. new pieces not listed here go at the end.
-goth girl - commission
-ME
+# the order of the "everything" pages, one title per line. 9 cards fill a page (my card and work with me are always first).
+# kept in groups so it makes sense: put a new piece with its group.
+# cyber + vex
+CYBER
 VEX
-Elsewhere OS
-Issue #01 — Bubblegum Bloodbath
-chained
-PS3 cases
-liquid chrome angel
+# pixel art
 Eid
+goth girl - commission
 byte.exe
-Videogame Vixen
+# elsewhere
+Elsewhere OS
 SkinMapper
+# 3D
 mini studio
-Antagonist — in ASCII
-bedazzled blackberry
 world's best talking stage
 another elf girl
-Being an artist who writes code
-Special Issue starburst
-spiked
-ask lil wayne
-the machine dreams of angels
-chin up
-photo strip
-name chain
 chrome elf
+chained
+liquid chrome angel
+spiked
+bedazzled blackberry
+name chain
+ask lil wayne
+chin up
 ocean
+# magazines + graphic design
+Issue #01 — Bubblegum Bloodbath
+Being an artist who writes code
+PS3 cases
+# digital art
+Antagonist — in ASCII
+the machine dreams of angels
+Videogame Vixen
+Special Issue starburst
+photo strip
 
 [piece]
-title: ME
+title: CYBER
 kind: 3d
 image: art/me.jpg
 video: art/me.mp4
