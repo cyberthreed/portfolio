@@ -69,7 +69,10 @@ offer: 3D renders, game assets, etc. | DM for prices | from 1 week
 offer: pixel art & 2D illustration | DM for prices | from 5 days
 offer: graphic design & promo | DM for prices | from 1 week
 offer: websites & apps | let's talk | from 1 week
-contact: https://cyberthreed.github.io/#all-my-socials
+# the "get in touch" popup: your email, then dm: name | link
+email: cyberstudios.comms@gmail.com
+touch: tell me what you want made, when you need it and your budget. pics and references help a lot ♡
+dm: instagram · @cyberthreed | https://www.instagram.com/cyberthreed/
 
 
 [feature]

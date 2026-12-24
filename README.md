@@ -100,7 +100,7 @@ note: pixel study in Aseprite: my normal drawing style, pixelated
 | `case problem:` … | `case sketches` · `case how` · `case result` turn it into a case study |
 | `chapter:` `solved:` `when:` | make it a long story: `chapter: title \| the story \| pictures`, `solved: problem \| fix`, `when: date \| what` |
 
-> 💡 `[hire]` is the work-with-me card (`offer: what | price | how long`) and `[feature]` is the big Elsewhere OS spot. both live at the top of `work.txt`.
+> 💡 `[hire]` is the work-with-me card (`offer: what | price | how long`, plus `email:`, `touch:` and `dm: name | link` for its get in touch popup) and `[feature]` is the big Elsewhere OS spot. both live at the top of `work.txt`.
 
 Your name, stickers, about line and tools are in the `[profile]` part at the top. Put `*stars*` around words in the about line to make them glow pink.
 

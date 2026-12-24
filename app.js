@@ -13,7 +13,7 @@ const store = { get: (k, d) => { try { return JSON.parse(localStorage.getItem('c
 
 // ---------- read work.txt ----------
 function parse(txt) {
-  const profile = { tools: [] }, hire = { offers: [] }, feature = { apps: [] }, github = { pins: [] }, work = [], order = []; let cur = null;
+  const profile = { tools: [] }, hire = { offers: [], dms: [] }, feature = { apps: [] }, github = { pins: [] }, work = [], order = []; let cur = null;
   for (const raw of txt.split(/\r?\n/)) {
     const line = raw.trim(); if (!line || line.startsWith('#')) continue;
     if (/^\[profile\]$/i.test(line)) { cur = profile; continue; }
@@ -28,6 +28,7 @@ function parse(txt) {
     if (cur === profile && key.startsWith('tools')) { profile.tools.push([key.replace(/^tools\s*/, '') || 'tools', val.split(',').map(s => s.trim()).filter(Boolean)]); continue; }
     if (cur === feature && key === 'app') { const [n, im, ...t] = val.split('|').map(s => s.trim()); feature.apps.push({ name: n, imgs: (im || '').split(',').map(s => safeFile(s.trim())).filter(Boolean), text: t.join(' | ') }); continue; }
     if (cur === github && key === 'pin') { const [repo, ...t] = val.split('|').map(s => s.trim()); if (/^[\w.-]+\/[\w.-]+$/.test(repo)) github.pins.push({ repo, note: t.join(' | ') }); continue; }
+    if (cur === hire && key === 'dm') { hire.dms.push(val.split('|').map(s => s.trim())); continue; }
     if (cur === hire && key === 'offer') { hire.offers.push(val.split('|').map(s => s.trim())); continue; }
     if (work.includes(cur) && ['chapter', 'solved', 'when'].includes(key)) { (cur[key] ||= []).push(val.split('|').map(s => s.trim())); continue; }
     cur[key] = val;
@@ -363,8 +364,26 @@ function build({ profile: P, hire: H, feature: F, github: G, pieces: ALL, order:
   function openHire() {
     const body = `<p class="hire-open">${esc(H.open || '')}</p><table class="hire-t"><thead><tr><th>what</th><th>price</th><th>takes</th></tr></thead><tbody>
       ${H.offers.map(o => `<tr><td>${esc(o[0])}</td><td>${esc(o[1] || '')}</td><td>${esc(o[2] || '')}</td></tr>`).join('')}</tbody></table>
-      ${safeUrl(H.contact) ? `<a class="v-open" href="${esc(H.contact)}" target="_blank" rel="noopener">✉ get in touch ↗</a>` : ''}`;
-    openViewer(H.title || 'work with me', 'commissions', body);
+      ${H.email || H.dms.length ? '<button class="v-open" data-touch>✉ get in touch</button>' : ''}`;
+    openViewer(H.title || 'work with me', 'commissions', body, (d, close) => { const b = d.querySelector('[data-touch]'); if (b) b.onclick = () => { close(); openTouch(); }; });
+  }
+  // the get in touch popup: email (tap to write, or copy it) + dms
+  function openTouch() {
+    const m = H.email || '';
+    const body = `${H.touch ? `<p class="touch-say">${esc(H.touch)}</p>` : ''}
+      ${m ? `<div class="touch-mail"><small>email me</small><b>${esc(m).replace('@', '<wbr>@')}</b><div><a class="v-open" href="mailto:${esc(m)}?subject=${encodeURIComponent('commission ✦')}">✉ write to me</a><button class="v-open cp" data-copy>copy it</button></div></div>` : ''}
+      ${H.dms.filter(x => safeUrl(x[1])).map(x => `<a class="touch-dm" href="${esc(x[1])}" target="_blank" rel="noopener"><span>or dm me</span><b>${esc(x[0])}</b><i>↗</i></a>`).join('')}
+      <button class="touch-back" data-back>← back to the list</button>`;
+    openViewer('get in touch', 'commissions', body, (d, close) => {
+      d.classList.add('touch');
+      d.querySelector('[data-back]').onclick = () => { close(); openHire(); };
+      const c = d.querySelector('[data-copy]');
+      if (c) c.onclick = async () => {
+        try { await navigator.clipboard.writeText(m); c.textContent = 'copied ♡'; }
+        catch { getSelection().selectAllChildren(d.querySelector('.touch-mail b')); c.textContent = 'press copy ♡'; }
+        setTimeout(() => { c.textContent = 'copy it'; }, 2000);
+      };
+    });
   }
   function openGuest() {
     const STICKERS = ['♡', '✦', '☆', '🐈‍⬛', '🎀', '💿', '🦋', '👾', '🍓', '⚡'];
