@@ -99,7 +99,6 @@ sticker: i built an OS ↓
 goth girl
 ME
 VEX
-clown boy
 Elsewhere OS
 Issue #01 — Bubblegum Bloodbath
 chained
@@ -259,16 +258,6 @@ tools: aseprite
 how: 14 hand-drawn frames on a 96x144 canvas
 year: 2026
 note: a commission. skull boots, fishnets and curls, animated frame by frame
-
-[piece]
-title: clown boy
-kind: pixel
-image: art/pixel-clown.png
-pixel: yes
-big: yes
-tools: aseprite
-year: 2026
-note: a commissioned portrait: ginger curls, a star eye and a lot of attitude
 
 [piece]
 title: Eid
