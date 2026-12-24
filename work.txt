@@ -96,7 +96,7 @@ sticker: i built an OS ↓
 [everything]
 # the order of the "everything" pages, one title per line. 9 cards fill a page (my card is always first).
 # mix the kinds so the colors stay balanced. new pieces not listed here go at the end.
-goth girl
+goth girl - commission
 ME
 VEX
 Elsewhere OS
@@ -249,7 +249,7 @@ year: 2026
 note: two poses, one soft window light
 
 [piece]
-title: goth girl
+title: goth girl - commission
 kind: pixel
 image: art/pixel-goth.gif
 pixel: yes
@@ -257,7 +257,7 @@ big: yes
 tools: aseprite
 how: 14 hand-drawn frames on a 96x144 canvas
 year: 2026
-note: a commission. skull boots, fishnets and curls, animated frame by frame
+note: commissioned piece. skull boots, fishnets and curls, animated frame by frame
 
 [piece]
 title: Eid
