@@ -65,10 +65,10 @@ pin: cyberthreed/CyberStudios | the CyberStudios wiki, the whole thing
 [hire]
 title: work with me
 open: open for commissions ✦
-offer: 3D renders, game assets, etc. | DM for prices | 2–3 weeks
-offer: pixel art & 2D illustration | DM for prices | 1 week
-offer: graphic design & promo | DM for prices | 1–2 weeks
-offer: websites & apps | let's talk | depends
+offer: 3D renders, game assets, etc. | DM for prices | from 1 week
+offer: pixel art & 2D illustration | DM for prices | from 5 days
+offer: graphic design & promo | DM for prices | from 1 week
+offer: websites & apps | let's talk | from 1 week
 contact: https://cyberthreed.github.io
 
 
