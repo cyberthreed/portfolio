@@ -528,3 +528,4 @@ nav.menu a.ghlink { background: var(--lm); border-color: var(--lm); color: var(-
 @media (max-width: 700px) { .st-pics.n3, .st-pics.n6 { grid-template-columns: repeat(2, 1fr); } .st-ch h3 { font-size: 25px; } }
 
 .hirepic { justify-content: safe center; font-size: 9.5px; line-height: 1.25; gap: 3px; } .hirepic b { font-size: 13px; line-height: 1.05; margin-bottom: 2px; }
+.hirepic { font-size: 9px; line-height: 1.15; gap: 2px; padding-top: 4px; padding-bottom: 4px; } .hirepic b { font-size: 12px; line-height: 1; }

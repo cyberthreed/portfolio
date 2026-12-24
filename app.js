@@ -312,7 +312,7 @@ function build({ profile: P, hire: H, feature: F, github: G, pieces: ALL, order:
   function card(p, n) {
     if (!p) return '<div class="pocket"></div>';
     if (p.kind === 'hire') return `<div class="pocket"><button class="card k-hire rare" data-id="hire" aria-label="work with me"><span class="face front"><span class="nm"><span class="t">${esc(HIRE.title)}</span><small>✦</small></span>
-        <span class="pic hirepic"><b>${esc(H.open || 'open for work')}</b>${H.offers.slice(0, 3).map(o => `<span>${esc(o[0])}</span>`).join('')}</span><span class="ty"><span>commissions</span><span>tap me</span></span><span class="holo"></span></span></button></div>`;
+        <span class="pic hirepic"><b>${esc((H.open || 'open for work').replace(/\s*✦\s*$/, ''))}</b>${H.offers.slice(0, 3).map(o => `<span>${esc(o[0])}</span>`).join('')}</span><span class="ty"><span>commissions</span><span>tap me</span></span><span class="holo"></span></span></button></div>`;
     if (p.kind === 'guest') return `<div class="pocket"><button class="card k-guest" data-id="guest" aria-label="sign the guestbook"><span class="face front"><span class="nm"><span class="t">guestbook</span><small>✎</small></span>
         <span class="pic gbpic">${store.get('guest', []).slice(-6).map(g => `<i>${esc(g.s)}</i>`).join('') || '<i>✦</i><i>♡</i><i>☆</i>'}<b>leave a sticker</b></span><span class="ty"><span>the back page</span><span>sign it</span></span></span></button></div>`;
     const rare = p.big || p.kind === 'me', lab = p.kind === 'me' ? 'the artist' : ({ '3d': '3D', digital: 'digital', graphic: 'graphic', editorial: 'editorial', dev: 'dev' }[p.kind] || KINDS[p.kind]), k = p.soon ? 'soon' : p.kind;
