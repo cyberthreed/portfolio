@@ -362,10 +362,12 @@ function build({ profile: P, hire: H, feature: F, github: G, pieces: ALL, order:
         spread.querySelector('.card.secret')?.animate([{ transform: 'scale(1.4) rotate(-10deg)', filter: 'brightness(2)' }, { transform: 'none', filter: 'none' }], { duration: 900, easing: 'cubic-bezier(.2,1.4,.4,1)' }); }, 1000); } });
 
   function openHire() {
+    const pages = (H.pages || '').split(',').map(s => safeFile(s.trim())).filter(Boolean);
     const body = `<p class="hire-open">${esc(H.open || '')}</p><table class="hire-t"><thead><tr><th>what</th><th>price</th><th>takes</th></tr></thead><tbody>
       ${H.offers.map(o => `<tr><td>${esc(o[0])}</td><td>${esc(o[1] || '')}</td><td>${esc(o[2] || '')}</td></tr>`).join('')}</tbody></table>
-      ${H.email || H.dms.length ? '<button class="v-open" data-touch>✉ get in touch</button>' : ''}`;
-    openViewer(H.title || 'work with me', 'commissions', body, (d, close) => { const b = d.querySelector('[data-touch]'); if (b) b.onclick = () => { close(); openTouch(); }; });
+      ${H.email || H.dms.length ? '<button class="v-open" data-touch>✉ get in touch</button>' : ''}
+      ${pages.length ? `<div class="hire-pages">${pages.map((s, i) => `<a href="${esc(s)}" target="_blank" rel="noopener" aria-label="commission page ${i + 1}, see it bigger"><img src="${esc(s)}" alt="${['commissions are open: 3D renders and game assets, pixel art and 2D illustration, graphic design and promo, websites and apps', 'the menu, with what i make and how long it takes', 'how it works: send me your idea, we talk it out, i make the thing, it is yours'][i] || ''}" loading="lazy"></a>`).join('')}</div>` : ''}`;
+    openViewer(H.title || 'work with me', 'commissions', body, (d, close) => { const b = d.querySelector('[data-touch]'); if (b) b.onclick = () => { close(); openTouch(); }; }, true);
   }
   // the get in touch popup: email (tap to write, or copy it) + dms
   function openTouch() {

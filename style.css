@@ -538,3 +538,9 @@ button.v-open { cursor: pointer; } .viewer.touch .v-card { width: min(520px, 100
 .touch-mail > div { display: flex; flex-wrap: wrap; gap: 0 14px; } .touch-mail .cp { background: var(--cr); box-shadow: 4px 4px 0 var(--pu); min-width: 104px; }
 .touch-dm { display: flex; flex-wrap: wrap; align-items: center; gap: 2px 10px; margin-top: 18px; padding: 12px 14px; border: 2px dashed var(--cy); color: var(--cr); text-decoration: none; } .touch-dm span { font: 10px 'Silkscreen'; color: var(--cy); } .touch-dm i { margin-left: auto; font-style: normal; } .touch-dm:hover { background: rgba(34,200,255,.14); }
 .touch-back { margin-top: 16px; padding: 6px 0; background: none; border: 0; color: var(--lm); font: 700 14px 'Space Grotesk'; cursor: pointer; }
+
+/* the commission pages inside work with me */
+.hire-pages { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin: 20px 0 6px; }
+.hire-pages a { display: block; border: 3px solid var(--cr); transition: translate .2s, rotate .2s; } .hire-pages img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 5; }
+.hire-pages a:hover, .hire-pages a:focus-visible { translate: 0 -4px; rotate: -1deg; border-color: var(--lm); }
+@media (max-width: 700px) { .hire-pages { grid-template-columns: 1fr; } }

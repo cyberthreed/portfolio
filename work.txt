@@ -65,6 +65,8 @@ pin: cyberthreed/CyberStudios | the CyberStudios wiki, the whole thing
 [hire]
 title: work with me
 open: open for commissions ✦
+# the commission pages from my post, in order (comma between)
+pages: art/commissions-1.jpg, art/commissions-2.jpg, art/commissions-3.jpg
 offer: 3D renders, game assets, etc. | DM for prices | from 2 weeks
 offer: pixel art & 2D illustration | DM for prices | from 5 days
 offer: graphic design & promo | DM for prices | from 1 week
